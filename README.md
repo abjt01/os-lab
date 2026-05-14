@@ -7,3 +7,6 @@ LateX LAB PRACTICALS QUES.
 DS LAB PRACTICALS QUES.
 
 DDCO Lab Prac. Ques.
+--
+sem4:
+dbms lab ques.
